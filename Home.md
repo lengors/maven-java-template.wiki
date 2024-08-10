@@ -25,7 +25,7 @@ The wiki is organized to provide you with all the information needed to make the
 - [Frequently Asked Questions](./Frequently-Asked-Questions): Frequently asked questions to help you troubleshoot common issues.
 - [Getting Started](./Getting-Started): Step-by-step instructions to help you set up and configure your project.
 - [Licenses and Credits](./Licenses-and-Credits): Information about the licenses of the project and acknowledgments of the tools and libraries used.
-- [Troubleshooting](./Troubleshooting.md): Information on solving issues that may arise when using the **maven-java-template**.
+- [Troubleshooting](./Troubleshooting): Information on solving issues that may arise when using the **maven-java-template**.
 - [Usage](./Usage): Details on how to use the various features and configurations available in the template.
 
 For detailed API documentation, visit our [Javadoc](https://javadoc.io/doc/io.github.lengors/maven-java-template) page. This resource provides comprehensive information about all classes, methods, and interfaces in the project.
