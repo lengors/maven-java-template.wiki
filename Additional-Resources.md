@@ -4,7 +4,6 @@ Below is a list of resources that can help you make the most of the **maven-java
 
 - [Maven Central Publishing Guide](https://central.sonatype.org/publish/)
 - [Checkstyle Documentation](https://checkstyle.org/documentation.html)
-- [Lombok Documentation](https://projectlombok.org/)
 - [Checker Framework Manual](https://checkerframework.org/manual/)
 - [Mockito Documentation](https://site.mockito.org/)
 - [JUnit 5 User Guide](https://junit.org/junit5/docs/current/user-guide/)

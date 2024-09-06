@@ -4,7 +4,6 @@ The **maven-java-template** repository is designed to be flexible, allowing you 
 
 The template includes several dependencies by default:
 
-- **Lombok**: Reduces boilerplate code with annotations.
 - **Checker Framework**: For null checking and other static analysis.
 - **Mockito**: For mocking in unit tests.
 - **JUnit**: The testing framework used in the template.

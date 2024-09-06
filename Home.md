@@ -6,7 +6,7 @@ Whether you're building a small library or a large-scale application, this templ
 
 ## Key Features
 
-- **Pre-configured Dependencies**: Includes essential libraries like Lombok, Checker Framework, Mockito, and JUnit for testing and development.
+- **Pre-configured Dependencies**: Includes essential libraries like Checker Framework, Mockito, and JUnit for testing and development.
 - **Comprehensive Maven Plugins**: Pre-configured plugins for Checkstyle, Source, Javadoc, GPG signing, JaCoCo, and more to streamline your build and release process.
 - **Branching Strategy**: Supports multiple branches (`main`, `beta`, `alpha`, `dev`) to manage different stages of development and release cycles.
 - **Automated CI/CD Pipelines**: Integrated workflows for code style checks, build and test automation across multiple platforms, static code analysis, and automated releases to Maven Central.

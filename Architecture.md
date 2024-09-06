@@ -4,7 +4,6 @@ The **maven-java-template** repository is structured to provide a solid foundati
 
 ### Dependencies
 
-- **Lombok**: Simplifies Java code by reducing boilerplate.
 - **Checker Framework**: Enhances type-checking, specifically for null safety.
 - **Mockito**: Used for creating mock objects in tests.
 - **JUnit**: Framework for unit testing.
